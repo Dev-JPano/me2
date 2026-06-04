@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Jhon Anthony Pano — Full Stack Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=DM+Mono:ital,wght@0,300;0,400;0,500;1,300&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="noise"></div>
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-dot" id="cursorDot"></div>
+
+  <nav id="navbar">
+    <div class="nav-logo">JAP<span class="accent">.</span></div>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#certs">Certs</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <button class="nav-cta" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">Hire Me</button>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <div class="mobile-nav" id="mobileNav">
+    <ul>
+      <li><a href="#about" onclick="closeMobileNav()">About</a></li>
+      <li><a href="#skills" onclick="closeMobileNav()">Skills</a></li>
+      <li><a href="#experience" onclick="closeMobileNav()">Experience</a></li>
+      <li><a href="#education" onclick="closeMobileNav()">Education</a></li>
+      <li><a href="#certs" onclick="closeMobileNav()">Certs</a></li>
+      <li><a href="#contact" onclick="closeMobileNav()">Contact</a></li>
+    </ul>
+  </div>
+
+  <section class="hero" id="hero">
+    <div class="hero-bg-grid"></div>
+    <div class="hero-glow glow-1"></div>
+    <div class="hero-glow glow-2"></div>
+    <div class="hero-content">
+      <div class="hero-eyebrow"><span class="dot-pulse"></span>Available for projects</div>
+      <h1 class="hero-name">
+        <span class="line-reveal">Jhon Anthony</span>
+        <span class="line-reveal delay-1">Pano<span class="accent">.</span></span>
+      </h1>
+      <p class="hero-role">Full Stack Developer <span class="sep">—</span> Freelancer</p>
+      <p class="hero-bio">I build digital systems that think clearly and feel effortless — from full-stack web apps and IoT integrations to smart hardware-software bridges. Based in Bohol, Philippines, serving clients everywhere.</p>
+      <div class="hero-actions">
+        <a href="#contact" class="btn-primary">Let's Work Together</a>
+        <a href="#experience" class="btn-ghost">View Experience ↓</a>
+      </div>
+      <div class="hero-meta">
+        <div class="meta-item"><span class="meta-label">Location</span><span class="meta-val">Buenavista, Bohol 🇵🇭</span></div>
+        <div class="meta-item"><span class="meta-label">Status</span><span class="meta-val status-open">Open to Work</span></div>
+        <div class="meta-item"><span class="meta-label">Focus</span><span class="meta-val">Web · IoT · Mobile</span></div>
+      </div>
+    </div>
+    <div class="hero-image-wrap">
+      <div class="photo-frame">
+        <div class="photo-placeholder" id="heroPhoto">
+          <div class="photo-initials">JAP</div>
+        </div>
+        <div class="photo-badge">4th Year BSIT</div>
+      </div>
+      <div class="floating-card fc-1"><span class="fc-icon">⚡</span><span>IoT Systems</span></div>
+      <div class="floating-card fc-2"><span class="fc-icon">🌐</span><span>Full Stack</span></div>
+      <div class="floating-card fc-3"><span class="fc-icon">📱</span><span>Mobile Dev</span></div>
+    </div>
+  </section>
+
+  <section class="about section-pad" id="about">
+    <div class="container">
+      <div class="section-label">01 / About</div>
+      <div class="about-grid">
+        <div class="about-text">
+          <h2 class="section-title">The person behind the code</h2>
+          <p>I'm Jhon Anthony Pano — a self-driven Full Stack Developer and IT freelancer from Buenavista, Bohol, Philippines. I've built systems across hospitality, logistics, and tech, giving me a rare mix of real-world domain knowledge and technical depth.</p>
+          <p>Currently pursuing my Bachelor of Science in Information Technology at Buenavista Community College (4th Year), I specialize in creating cross-platform web and mobile applications, designing IoT systems, and delivering complete digital solutions for clients who want things done right the first time.</p>
+          <p>My approach is simple: understand the problem deeply, build cleanly, and ship something that actually works.</p>
+          <div class="about-socials">
+            <a href="https://github.com/Dev-JPano" target="_blank" class="social-pill"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" alt=""> GitHub</a>
+            <a href="https://www.linkedin.com/in/jhon-anthony-pano-830242335/" target="_blank" class="social-pill"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" alt=""> LinkedIn</a>
+            <a href="https://www.facebook.com/studentJPano" target="_blank" class="social-pill"><svg width="16" height="16" viewBox="0 0 24 24" fill="#1877F2"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg> Facebook</a>
+            <a href="https://x.com/l_synapse" target="_blank" class="social-pill"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.747l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg> X / Twitter</a>
+            <a href="https://t.me/jacpano" target="_blank" class="social-pill"><svg width="16" height="16" viewBox="0 0 24 24" fill="#26A5E4"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg> Telegram</a>
+          </div>
+        </div>
+        <div class="about-stats">
+          <div class="stat-card"><div class="stat-num">6+</div><div class="stat-desc">Years Work Experience</div></div>
+          <div class="stat-card"><div class="stat-num">15+</div><div class="stat-desc">Technologies Mastered</div></div>
+          <div class="stat-card"><div class="stat-num">6</div><div class="stat-desc">Certifications Earned</div></div>
+          <div class="stat-card"><div class="stat-num">∞</div><div class="stat-desc">Problems Solved</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="skills section-pad" id="skills">
+    <div class="container">
+      <div class="section-label">02 / Skills</div>
+      <h2 class="section-title">Tools of the trade</h2>
+      <p class="section-sub">Technologies I've built with, shipped with, and relied on.</p>
+      <div class="skills-grid" id="skillsGrid">
+        <noscript>Enable JavaScript to load skills.</noscript>
+      </div>
+    </div>
+  </section>
+
+  <section class="experience section-pad" id="experience">
+    <div class="container">
+      <div class="section-label">03 / Experience</div>
+      <h2 class="section-title">Where I've been</h2>
+      <div class="timeline">
+        <div class="timeline-item" data-aos>
+          <div class="timeline-dot"></div>
+          <div class="timeline-date">Current</div>
+          <div class="timeline-card">
+            <div class="tc-header">
+              <div><h3 class="tc-role">Technical Solutions Developer</h3><p class="tc-company">Freelancing — IT Services</p><p class="tc-loc">🌐 Remote</p></div>
+              <div class="tc-badge current">Active</div>
+            </div>
+            <ul class="tc-bullets">
+              <li>Developing cross-platform web and mobile applications with modern UX focus</li>
+              <li>Designing and implementing IoT systems and intelligent hardware-software integrations</li>
+              <li>Producing digital assets and graphic designs to enhance brand identity</li>
+              <li>Providing academic technical assistance including system logic and documentation</li>
+              <li>Executing specialized office and data-related tasks to optimize administrative workflows</li>
+            </ul>
+          </div>
+        </div>
+        <div class="timeline-item" data-aos>
+          <div class="timeline-dot"></div>
+          <div class="timeline-date">2022 – 2023</div>
+          <div class="timeline-card">
+            <div class="tc-header"><div><h3 class="tc-role">Logistics & Inventory Lead</h3><p class="tc-company">CNS Int'l. Inc.</p><p class="tc-loc">📍 Mandaue, Cebu, Philippines</p></div></div>
+            <ul class="tc-bullets">
+              <li>Directed logistical workflows for accurate and timely distribution of imported goods</li>
+              <li>Managed warehouse inventory systems — categorization, storage optimization, auditing</li>
+              <li>Served as primary point of contact for customers with technical product information</li>
+              <li>Collaborated on floor management for enhanced operational efficiency</li>
+            </ul>
+          </div>
+        </div>
+        <div class="timeline-item" data-aos>
+          <div class="timeline-dot"></div>
+          <div class="timeline-date">2021</div>
+          <div class="timeline-card">
+            <div class="tc-header"><div><h3 class="tc-role">Service & Kitchen Assistant</h3><p class="tc-company">Parilya Restaurant</p><p class="tc-loc">📍 IL Corso, Cebu, Philippines</p></div></div>
+            <ul class="tc-bullets">
+              <li>Coordinated efficient dish and beverage flow from kitchen and bar to guests</li>
+              <li>Maintained real-time communication between service and back-of-house teams</li>
+              <li>Supported culinary operations through food preparation and station maintenance</li>
+            </ul>
+          </div>
+        </div>
+        <div class="timeline-item" data-aos>
+          <div class="timeline-dot"></div>
+          <div class="timeline-date">2020</div>
+          <div class="timeline-card">
+            <div class="tc-header"><div><h3 class="tc-role">Assistant Technician (OJT)</h3><p class="tc-company">UltraFix</p><p class="tc-loc">📍 Talisay City, Cebu, Philippines</p></div></div>
+            <ul class="tc-bullets">
+              <li>Assisted in troubleshooting and repair of consumer electronics and hardware</li>
+              <li>Performed preventive maintenance and professional cleaning of HVAC systems</li>
+              <li>Supported circuit diagnostics and component-level testing to identify failures</li>
+              <li>Maintained technical documentation for repair logs and service reports</li>
+            </ul>
+          </div>
+        </div>
+        <div class="timeline-item" data-aos>
+          <div class="timeline-dot"></div>
+          <div class="timeline-date">2018 – 2020</div>
+          <div class="timeline-card">
+            <div class="tc-header"><div><h3 class="tc-role">Head Waiter (On Call)</h3><p class="tc-company">Garces Royal Garden — Catering Services</p><p class="tc-loc">📍 Talisay City, Cebu, Philippines</p></div></div>
+            <ul class="tc-bullets">
+              <li>Directed high-capacity event operations ensuring premium guest experience</li>
+              <li>Led and supervised multidisciplinary team for seamless event execution</li>
+              <li>Served as primary liaison for event organizers managing real-time communications</li>
+              <li>Oversaw financial transactions and payment processing for catering contracts</li>
+              <li>Contributed to venue design and spatial planning aligned with client themes</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="education section-pad" id="education">
+    <div class="container">
+      <div class="section-label">04 / Education</div>
+      <h2 class="section-title">Academic journey</h2>
+      <div class="edu-grid">
+        <div class="edu-card current-edu">
+          <div class="edu-year">Present</div>
+          <div class="edu-icon">🎓</div>
+          <h3>Bachelor of Science in Information Technology</h3>
+          <p class="edu-school">Buenavista Community College</p>
+          <p class="edu-loc">Buenavista, Bohol, Philippines</p>
+          <span class="edu-badge">3rd Year Student</span>
+        </div>
+        <div class="edu-card">
+          <div class="edu-year">2020</div>
+          <div class="edu-icon">📘</div>
+          <h3>Electronic Products Assembly & Servicing (EPAS) — NC II</h3>
+          <p class="edu-school">Lagtang National (Night) Senior High School</p>
+          <p class="edu-loc">Lagtang, Talisay City, Cebu, Philippines</p>
+          <span class="edu-badge">Senior High Graduate</span>
+        </div>
+        <div class="edu-card">
+          <div class="edu-year">2018</div>
+          <div class="edu-icon">📗</div>
+          <h3>Secondary Education — Junior High</h3>
+          <p class="edu-school">Lagtang National (Night) High School</p>
+          <p class="edu-loc">Lagtang, Talisay City, Cebu, Philippines</p>
+        </div>
+        <div class="edu-card">
+          <div class="edu-year">2014</div>
+          <div class="edu-icon">📕</div>
+          <h3>Primary Education</h3>
+          <p class="edu-school">Lagtang Elementary School</p>
+          <p class="edu-loc">Lagtang, Talisay City, Cebu, Philippines</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="certs section-pad" id="certs">
+    <div class="container">
+      <div class="section-label">05 / Certifications</div>
+      <h2 class="section-title">Credentials earned</h2>
+      <p class="section-sub">Professional microcredentials from globally recognized institutions.</p>
+      <div class="certs-grid" id="certsGrid">
+        <noscript>Enable JavaScript to load certifications.</noscript>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact section-pad" id="contact">
+    <div class="container">
+      <div class="section-label">06 / Contact</div>
+      <h2 class="section-title">Let's build something</h2>
+      <p class="section-sub">Open to freelance projects, collaborations, and full-time opportunities.</p>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <div class="ci-item"><span class="ci-icon">📧</span><div><span class="ci-label">Email</span><a href="mailto:jacpano@gmail.com" class="ci-val">jacpano@gmail.com</a></div></div>
+          <div class="ci-item"><span class="ci-icon">📍</span><div><span class="ci-label">Location</span><span class="ci-val">Buenavista, Bohol, Philippines</span></div></div>
+          <div class="ci-item"><span class="ci-icon">💬</span><div><span class="ci-label">Telegram</span><a href="https://t.me/jacpano" target="_blank" class="ci-val">t.me/jacpano</a></div></div>
+          <div class="ci-item"><span class="ci-icon">🕐</span><div><span class="ci-label">Response Time</span><span class="ci-val">Usually within 24 hours</span></div></div>
+          <div class="contact-note">Open to freelance &amp; remote roles. Currently a 3rd Year BSIT student — flexible schedule.</div>
+        </div>
+        <div class="contact-form-wrap">
+          <form id="contactForm" class="contact-form" onsubmit="previewEmail(event)">
+            <div class="form-row">
+              <div class="form-group"><label for="senderName">Your Name</label><input type="text" id="senderName" name="senderName" placeholder="Juan dela Cruz" required /></div>
+              <div class="form-group"><label for="returnEmail">Your Email</label><input type="email" id="returnEmail" name="returnEmail" placeholder="juan@example.com" required /></div>
+            </div>
+            <div class="form-group"><label for="subject">Subject</label><input type="text" id="subject" name="subject" placeholder="Project Inquiry / Collaboration" required /></div>
+            <div class="form-group"><label for="message">Message</label><textarea id="message" name="message" rows="5" placeholder="Tell me about your project or how we can work together..." required></textarea></div>
+            <button type="submit" class="btn-primary btn-full"><span class="btn-text">Preview & Send</span><span class="btn-icon">→</span></button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="modal-overlay" id="modalOverlay" onclick="closeModal()">
+    <div class="modal" onclick="event.stopPropagation()">
+      <div class="modal-header">
+        <div><h3>📧 Email Preview</h3><p>This is exactly what will be sent</p></div>
+        <button class="modal-close" onclick="closeModal()">✕</button>
+      </div>
+      <div class="modal-body"><div class="email-preview" id="emailPreview"></div></div>
+      <div class="modal-footer">
+        <button class="btn-ghost" onclick="closeModal()">← Edit</button>
+        <button class="btn-primary" id="sendBtn" onclick="sendEmail()"><span id="sendBtnText">Send Email</span></button>
+      </div>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-logo">JAP<span class="accent">.</span></div>
+        <p class="footer-copy">Jhon Anthony Pano · Buenavista, Bohol, Philippines</p>
+        <p class="footer-copy small">Built with care · © <span id="footerYear"></span></p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

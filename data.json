@@ -1,0 +1,260 @@
+{
+  "profile": [
+    "https://res.cloudinary.com/dliri1ig9/image/upload/v1780516393/p1_goxreg.png",
+    "https://res.cloudinary.com/dliri1ig9/image/upload/v1780516394/white_tzytc3.png",
+    "https://res.cloudinary.com/dliri1ig9/image/upload/v1780516393/p2_mdt2xj.png",
+    "https://res.cloudinary.com/dliri1ig9/image/upload/v1780497839/headshot_xxrirz.png",
+    "https://res.cloudinary.com/dliri1ig9/image/upload/v1777579045/11_cnpqfx.jpg",
+    "https://res.cloudinary.com/dliri1ig9/image/upload/v1780516393/tony_t9wiyg.png"
+  ],
+  "skills": [
+    {
+      "languages": [
+        {
+          "name": "Python",
+          "img": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg"
+        },
+        {
+          "name": "JavaScript",
+          "img": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg"
+        },
+        {
+          "name": "PHP",
+          "img": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg"
+        },
+        {
+          "name": "Java",
+          "img": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg"
+        },
+        {
+          "name": "Kotlin",
+          "img": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kotlin/kotlin-original.svg"
+        },
+        {
+          "name": "C",
+          "img": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg"
+        },
+        {
+          "name": "C++",
+          "img": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg"
+        },
+        {
+          "name": "C#",
+          "img": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg"
+        },
+        {
+          "name": "Dart",
+          "img": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dart/dart-original.svg"
+        }
+      ]
+    },
+    {
+      "web & frameworks": [
+        {
+          "name": "HTML5",
+          "img": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg"
+        },
+        {
+          "name": "CSS3",
+          "img": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg"
+        },
+        {
+          "name": "Bootstrap",
+          "img": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg"
+        },
+        {
+          "name": "Bulma",
+          "img": "https://cdn.jsdelivr.net/npm/simple-icons@16.22.0/icons/bulma.svg"
+        },
+        {
+          "name": "Tailwind CSS",
+          "img": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg"
+        },
+        {
+          "name": "Flask",
+          "img": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flask/flask-original.svg"
+        },
+        {
+          "name": "ReactJS",
+          "img": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg"
+        },
+        {
+          "name": "NextJS",
+          "img": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg"
+        },
+        {
+          "name": "Flutter",
+          "img": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flutter/flutter-original.svg"
+        },
+        {
+          "name": "Material UI",
+          "img": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/materialui/materialui-original.svg"
+        }
+      ]
+    },
+    {
+      "databases": [
+        {
+          "name": "MySQL",
+          "img": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg"
+        },
+        {
+          "name": "SQL",
+          "img": "https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/icons/database.svg"
+        },
+        {
+          "name": "MariaDB",
+          "img": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mariadb/mariadb-original.svg"
+        },
+        {
+          "name": "SQLite",
+          "img": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlite/sqlite-original.svg"
+        },
+        {
+          "name": "Supabase",
+          "img": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/supabase/supabase-original.svg"
+        },
+        {
+          "name": "Firebase",
+          "img": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/firebase/firebase-plain.svg"
+        },
+        {
+          "name": "XAMPP",
+          "img": "https://cdn.jsdelivr.net/npm/simple-icons@16.22.0/icons/xampp.svg"
+        }
+      ]
+    },
+    {
+      "iot & hardware": [
+        {
+          "name": "Arduino",
+          "img": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/arduino/arduino-original.svg"
+        },
+        {
+          "name": "Raspberry Pi",
+          "img": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/raspberrypi/raspberrypi-original.svg"
+        },
+        {
+          "name": "ESP32",
+          "img": "https://cdn.jsdelivr.net/npm/simple-icons@16.22.0/icons/espressif.svg"
+        }
+      ]
+    },
+    {
+      "cloud & devops": [
+        {
+          "name": "GitHub",
+          "img": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg"
+        },
+        {
+          "name": "GitLab",
+          "img": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/gitlab/gitlab-original.svg"
+        },
+        {
+          "name": "Vercel",
+          "img": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vercel/vercel-original.svg"
+        },
+        {
+          "name": "Render",
+          "img": "https://cdn.jsdelivr.net/npm/simple-icons@16.22.0/icons/render.svg"
+        },
+        {
+          "name": "NodeJS",
+          "img": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg"
+        },
+        {
+          "name": "YOLO",
+          "img": "https://cdn.jsdelivr.net/npm/simple-icons@16.22.0/icons/ultralytics.svg"
+        },
+        {
+          "name": "Roboflow",
+          "img": "https://cdn.jsdelivr.net/npm/simple-icons@16.22.0/icons/roboflow.svg"
+        },
+        {
+          "name": "HuggingFace",
+          "img": "https://cdn.jsdelivr.net/npm/simple-icons@16.22.0/icons/huggingface.svg"
+        },
+        {
+          "name": "Kaggle",
+          "img": "https://cdn.jsdelivr.net/npm/simple-icons@16.22.0/icons/kaggle.svg"
+        }
+      ]
+    },
+    {
+      "design & tools": [
+        {
+          "name": "Figma",
+          "img": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg"
+        },
+        {
+          "name": "Word",
+          "img": "https://cdn-icons-png.flaticon.com/128/888/888883.png"
+        },
+        {
+          "name": "Excel",
+          "img": "https://cdn-icons-png.flaticon.com/128/888/888850.png"
+        },
+        {
+          "name": "PowerPoint",
+          "img": "https://cdn-icons-png.flaticon.com/128/888/888874.png"
+        },
+        {
+          "name": "Adobe Illustrator",
+          "img": "https://cdn-icons-png.flaticon.com/128/5968/5968472.png"
+        },
+        {
+          "name": "Adobe Photoshop",
+          "img": "https://cdn-icons-png.flaticon.com/128/5968/5968520.png"
+        },
+        {
+          "name": "Canva",
+          "img": "https://1000logos.net/wp-content/uploads/2023/02/Canva-logo.png"
+        }
+      ]
+    }
+  ],
+  "certifications": [
+    {
+      "title": "Fundamentals of HIPAA Law and Its Privacy Rules",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Alison_logo_2019.svg/320px-Alison_logo_2019.svg.png",
+      "date": "2026",
+      "source": "Alison",
+      "type": "Microcredential"
+    },
+    {
+      "title": "Introduction to Postman API",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Great_Learning_Logo.svg/320px-Great_Learning_Logo.svg.png",
+      "date": "2026",
+      "source": "Great Learning",
+      "type": "Microcredential"
+    },
+    {
+      "title": "Introduction to Cloud API",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Great_Learning_Logo.svg/320px-Great_Learning_Logo.svg.png",
+      "date": "2026",
+      "source": "Great Learning",
+      "type": "Microcredential"
+    },
+    {
+      "title": "Introduction to Modern AI",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Cisco_logo_blue_2016.svg/320px-Cisco_logo_blue_2016.svg.png",
+      "date": "2026",
+      "source": "Cisco",
+      "type": "Microcredential"
+    },
+    {
+      "title": "Introduction to Cybersecurity",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Cisco_logo_blue_2016.svg/320px-Cisco_logo_blue_2016.svg.png",
+      "date": "2025",
+      "source": "Cisco",
+      "type": "Microcredential"
+    },
+    {
+      "title": "SQL Server Foundations Course",
+      "img": "",
+      "date": "2025",
+      "source": "Scholarhat",
+      "type": "Microcredential"
+    }
+  ]
+}
